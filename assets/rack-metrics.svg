@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-label="AUXUWA Hardware Lab Telemetry Rack — 826 commits, 12 repos, 16 stars">
+  <defs>
+    <!-- Unified dark brushed steel rack faceplate with subtle cool-left CRT / warm-right lamp ambient spill -->
+    <linearGradient id="rackChassis" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#19232c"/>
+      <stop offset="48%" stop-color="#1c242e"/>
+      <stop offset="100%" stop-color="#25211c"/>
+    </linearGradient>
+    <linearGradient id="rackTopBevel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#314c4a"/>
+      <stop offset="55%" stop-color="#3b4958"/>
+      <stop offset="100%" stop-color="#5e4b35"/>
+    </linearGradient>
+    <linearGradient id="crtGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050e0c"/>
+      <stop offset="100%" stop-color="#081713"/>
+    </linearGradient>
+    <filter id="p31Glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="amberGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1.3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Bench Dark Surround -->
+  <rect width="900" height="184" fill="#0c1014" shape-rendering="crispEdges"/>
+
+  <!-- 19-Inch Rack-Mount Cast Steel Outer Chassis -->
+  <rect x="2" y="2" width="896" height="180" fill="url(#rackChassis)" stroke="#2e3b49" stroke-width="2" shape-rendering="crispEdges"/>
+  <!-- Top Lit Metallic Bevel (catches CRT green left + tungsten lamp warm right) -->
+  <rect x="4" y="4" width="892" height="2" fill="url(#rackTopBevel)" shape-rendering="crispEdges"/>
+  <!-- Bottom Shadow Lip -->
+  <rect x="4" y="178" width="892" height="2" fill="#0d1218" shape-rendering="crispEdges"/>
+
+  <!-- Left & Right Rack Ears with Mounting Slots -->
+  <rect x="4" y="6" width="14" height="172" fill="#141b23" shape-rendering="crispEdges"/>
+  <rect x="882" y="6" width="14" height="172" fill="#1b1916" shape-rendering="crispEdges"/>
+  <line x1="18" y1="6" x2="18" y2="178" stroke="#0d1218" stroke-width="2" shape-rendering="crispEdges"/>
+  <line x1="882" y1="6" x2="882" y2="178" stroke="#0d1218" stroke-width="2" shape-rendering="crispEdges"/>
+  
+    <rect x="7" y="18" width="8" height="8" fill="#0d1116" shape-rendering="crispEdges"/>
+    <rect x="8" y="19" width="6" height="6" fill="#2a3542" shape-rendering="crispEdges"/>
+    <rect x="8" y="19" width="5" height="1" fill="#4f6176" shape-rendering="crispEdges"/>
+    <rect x="9" y="22" width="4" height="1" fill="#10161d" shape-rendering="crispEdges"/>
+  
+  
+    <rect x="7" y="158" width="8" height="8" fill="#0d1116" shape-rendering="crispEdges"/>
+    <rect x="8" y="159" width="6" height="6" fill="#2a3542" shape-rendering="crispEdges"/>
+    <rect x="8" y="159" width="5" height="1" fill="#4f6176" shape-rendering="crispEdges"/>
+    <rect x="9" y="162" width="4" height="1" fill="#10161d" shape-rendering="crispEdges"/>
+  
+  
+    <rect x="885" y="18" width="8" height="8" fill="#0d1116" shape-rendering="crispEdges"/>
+    <rect x="886" y="19" width="6" height="6" fill="#2a3542" shape-rendering="crispEdges"/>
+    <rect x="886" y="19" width="5" height="1" fill="#4f6176" shape-rendering="crispEdges"/>
+    <rect x="887" y="22" width="4" height="1" fill="#10161d" shape-rendering="crispEdges"/>
+  
+  
+    <rect x="885" y="158" width="8" height="8" fill="#0d1116" shape-rendering="crispEdges"/>
+    <rect x="886" y="159" width="6" height="6" fill="#2a3542" shape-rendering="crispEdges"/>
+    <rect x="886" y="159" width="5" height="1" fill="#4f6176" shape-rendering="crispEdges"/>
+    <rect x="887" y="162" width="4" height="1" fill="#10161d" shape-rendering="crispEdges"/>
+  
+
+  <!-- Subtle Horizontal Brushed Titanium Scanlines on Faceplate -->
+  <line x1="20" y1="28" x2="880" y2="28" stroke="#25313e" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="20" y1="29" x2="880" y2="29" stroke="#10161d" stroke-width="1" shape-rendering="crispEdges"/>
+
+  <!-- ========================================================================
+       BAY 1: UNIT-02 // COUNTER (Live Digital Telemetry Readout)
+       ======================================================================== -->
+  <g>
+    <!-- Silkscreen Header & Status LEDs -->
+    <rect x="30" y="13" width="6" height="6" fill="#34d9a3" filter="url(#p31Glow)" shape-rendering="crispEdges"/>
+    <rect x="40" y="13" width="6" height="6" fill="#f7ae54" filter="url(#amberGlow)" shape-rendering="crispEdges"/>
+    <text x="54" y="19" fill="#9fb5cc" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2">UNIT-02 // COUNTER</text>
+    <text x="298" y="19" text-anchor="end" fill="#5e748b" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600">12M PUBLIC</text>
+
+    <!-- Recessed Phosphor Glass Bezel -->
+    <rect x="28" y="38" width="272" height="114" fill="#0d141b" stroke="#27393b" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="31" y="41" width="266" height="108" fill="url(#crtGlass)" stroke="#174036" stroke-width="1" shape-rendering="crispEdges"/>
+    <!-- Inner 2x2 Graticule Crosshair -->
+    <line x1="164" y1="44" x2="164" y2="146" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/>
+    <line x1="34" y1="95" x2="294" y2="95" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/>
+
+    <!-- Cell 1: Commits (12M) -->
+    <text x="42" y="57" fill="#469e82" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.8">COMMITS · 12M</text>
+    <text x="42" y="84" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="25" font-weight="700" filter="url(#p31Glow)">826</text>
+
+    <!-- Cell 2: Public Repos -->
+    <text x="176" y="57" fill="#469e82" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.8">PUBLIC REPOS</text>
+    <text x="176" y="84" fill="#bfffdf" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="25" font-weight="700" filter="url(#p31Glow)">12</text>
+
+    <!-- Cell 3: Total Stars (Warm Tungsten Amber Readout) -->
+    <text x="42" y="111" fill="#b37738" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.8">TOTAL STARS</text>
+    <text x="42" y="138" fill="#f7ae54" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="25" font-weight="700" filter="url(#amberGlow)">16</text>
+
+    <!-- Cell 4: Active Days & Streak (Oscilloscope Cyan Readout) -->
+    <text x="176" y="111" fill="#3a8eb5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.8">ACTIVE / STREAK</text>
+    <text x="176" y="138" fill="#7cd8ff" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="21" font-weight="700">59d<tspan fill="#38b6ec" font-size="13"> / 10d</tspan></text>
+  </g>
+
+  <!-- Vertical Module Divider 1 -->
+  <line x1="310" y1="34" x2="310" y2="172" stroke="#0d1218" stroke-width="2" shape-rendering="crispEdges"/>
+  <line x1="312" y1="34" x2="312" y2="172" stroke="#283542" stroke-width="1" shape-rendering="crispEdges"/>
+
+  <!-- ========================================================================
+       BAY 2: SPEC // 52W ACTIVITY (Mini Phosphor CRT Spectrum Analyzer)
+       ======================================================================== -->
+  <g>
+    <rect x="322" y="13" width="6" height="6" fill="#34d9a3" filter="url(#p31Glow)" shape-rendering="crispEdges"/>
+    <text x="336" y="19" fill="#9fb5cc" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2">SPEC // 52W ACTIVITY</text>
+    <text x="614" y="19" text-anchor="end" fill="#f7ae54" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700">PEAK 2026-10 · 359</text>
+
+    <!-- Recessed Spectrum CRT Glass -->
+    <rect x="320" y="38" width="296" height="114" fill="#0d141b" stroke="#27393b" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="323" y="41" width="290" height="108" fill="url(#crtGlass)" stroke="#174036" stroke-width="1" shape-rendering="crispEdges"/>
+    <!-- Subtle top-left CRT glass reflection hairline -->
+    <line x1="326" y1="43" x2="378" y2="43" stroke="#6df2c4" stroke-opacity="0.22" stroke-width="1" shape-rendering="crispEdges"/>
+    <line x1="326" y1="66" x2="608" y2="66" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="326" y1="84" x2="608" y2="84" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="326" y1="102" x2="608" y2="102" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="326" y1="120" x2="608" y2="120" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="326" y1="138" x2="608" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="360" y1="50" x2="360" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="396" y1="50" x2="396" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="432" y1="50" x2="432" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="468" y1="50" x2="468" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="504" y1="50" x2="504" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="540" y1="50" x2="540" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/><line x1="576" y1="50" x2="576" y2="138" stroke="#0f2b23" stroke-width="1" stroke-dasharray="2 3" shape-rendering="crispEdges"/>
+    <rect x="328" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="334" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/>
+        <rect x="339" y="130" width="4" height="6" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="339" y="130" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="345" y="130" width="4" height="6" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="345" y="130" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="350" y="132" width="4" height="4" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="350" y="132" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="356" y="131" width="4" height="5" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="356" y="131" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      <rect x="361" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="367" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="372" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="378" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="383" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/>
+        <rect x="389" y="129" width="4" height="7" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="389" y="129" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      <rect x="394" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="400" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/>
+        <rect x="405" y="132" width="4" height="4" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="405" y="132" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="411" y="132" width="4" height="4" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="411" y="132" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      <rect x="416" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="422" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="427" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="433" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="438" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="444" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="449" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="455" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="460" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="466" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="471" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="477" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="482" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="488" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="493" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="499" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="504" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="510" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="515" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="521" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/>
+        <rect x="526" y="132" width="4" height="4" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="526" y="132" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="532" y="111" width="4" height="25" fill="#209973" shape-rendering="crispEdges"/>
+        <rect x="532" y="111" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="537" y="108" width="4" height="28" fill="#209973" shape-rendering="crispEdges"/>
+        <rect x="537" y="108" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="543" y="92" width="4" height="44" fill="#34d9a3" shape-rendering="crispEdges"/>
+        <rect x="543" y="92" width="4" height="2" fill="#bfffdf" shape-rendering="crispEdges"/>
+      
+        <rect x="548" y="122" width="4" height="14" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="548" y="122" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="554" y="112" width="4" height="24" fill="#209973" shape-rendering="crispEdges"/>
+        <rect x="554" y="112" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="559" y="62" width="4" height="74" fill="#e0822d" shape-rendering="crispEdges"/>
+        <rect x="559" y="62" width="4" height="3" fill="#ffe1a8" shape-rendering="crispEdges"/>
+      
+        <rect x="565" y="113" width="4" height="23" fill="#209973" shape-rendering="crispEdges"/>
+        <rect x="565" y="113" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="570" y="127" width="4" height="9" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="570" y="127" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      <rect x="576" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/><rect x="581" y="134" width="4" height="2" fill="#102b23" shape-rendering="crispEdges"/>
+        <rect x="587" y="127" width="4" height="9" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="587" y="127" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="592" y="126" width="4" height="10" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="592" y="126" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="598" y="131" width="4" height="5" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="598" y="131" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="603" y="127" width="4" height="9" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="603" y="127" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+        <rect x="609" y="128" width="4" height="8" fill="#14664d" shape-rendering="crispEdges"/>
+        <rect x="609" y="128" width="4" height="2" fill="#6df2c4" shape-rendering="crispEdges"/>
+      
+    <!-- Baseline & Axis Readout -->
+    <line x1="326" y1="137" x2="608" y2="137" stroke="#1c4f41" stroke-width="1" shape-rendering="crispEdges"/>
+    <text x="328" y="146" fill="#397a65" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="600">-52W</text>
+    <text x="468" y="146" text-anchor="middle" fill="#397a65" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="600">-26W</text>
+    <text x="608" y="146" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="600">NOW</text>
+  </g>
+
+  <!-- Vertical Module Divider 2 -->
+  <line x1="628" y1="34" x2="628" y2="172" stroke="#0d1218" stroke-width="2" shape-rendering="crispEdges"/>
+  <line x1="630" y1="34" x2="630" y2="172" stroke="#3a332a" stroke-width="1" shape-rendering="crispEdges"/>
+
+  <!-- ========================================================================
+       BAY 3: BUS // LANG STACK (Recessed Segmented LED Logic Meters)
+       ======================================================================== -->
+  <g>
+    <rect x="642" y="13" width="6" height="6" fill="#38b6ec" shape-rendering="crispEdges"/>
+    <text x="656" y="19" fill="#b4a798" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2">BUS // STACK</text>
+    <text x="870" y="19" text-anchor="end" fill="#827769" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600">LOG-WEIGHTED</text>
+
+    <!-- Recessed Logic Meter Bay -->
+    <rect x="640" y="38" width="232" height="114" fill="#10151b" stroke="#36322b" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="643" y="41" width="226" height="108" fill="#090f14" stroke="#1e2730" stroke-width="1" shape-rendering="crispEdges"/>
+    
+        <text x="654" y="59" fill="#9eb4c9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">C</text>
+        <rect x="722" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="729" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="736" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="743" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="750" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="757" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="764" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="771" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="778" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="785" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="792" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="799" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="806" y="52" width="5" height="7" fill="#38b6ec" shape-rendering="crispEdges"/><rect x="813" y="52" width="5" height="7" fill="#7cd8ff" shape-rendering="crispEdges"/><rect x="820" y="52" width="5" height="7" fill="#0d2633" shape-rendering="crispEdges"/><rect x="827" y="52" width="5" height="7" fill="#0d2633" shape-rendering="crispEdges"/>
+        <text x="864" y="59" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">43%</text>
+      
+        <text x="654" y="76" fill="#9eb4c9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">Python</text>
+        <rect x="722" y="69" width="5" height="7" fill="#34d9a3" shape-rendering="crispEdges"/><rect x="729" y="69" width="5" height="7" fill="#34d9a3" shape-rendering="crispEdges"/><rect x="736" y="69" width="5" height="7" fill="#34d9a3" shape-rendering="crispEdges"/><rect x="743" y="69" width="5" height="7" fill="#34d9a3" shape-rendering="crispEdges"/><rect x="750" y="69" width="5" height="7" fill="#6df2c4" shape-rendering="crispEdges"/><rect x="757" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="764" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="771" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="778" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="785" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="792" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="799" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="806" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="813" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="820" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/><rect x="827" y="69" width="5" height="7" fill="#0b261e" shape-rendering="crispEdges"/>
+        <text x="864" y="76" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">16%</text>
+      
+        <text x="654" y="93" fill="#9eb4c9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">Dart</text>
+        <rect x="722" y="86" width="5" height="7" fill="#56c4f5" shape-rendering="crispEdges"/><rect x="729" y="86" width="5" height="7" fill="#56c4f5" shape-rendering="crispEdges"/><rect x="736" y="86" width="5" height="7" fill="#56c4f5" shape-rendering="crispEdges"/><rect x="743" y="86" width="5" height="7" fill="#56c4f5" shape-rendering="crispEdges"/><rect x="750" y="86" width="5" height="7" fill="#a3e4ff" shape-rendering="crispEdges"/><rect x="757" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="764" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="771" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="778" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="785" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="792" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="799" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="806" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="813" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="820" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/><rect x="827" y="86" width="5" height="7" fill="#0f2836" shape-rendering="crispEdges"/>
+        <text x="864" y="93" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">14%</text>
+      
+        <text x="654" y="110" fill="#9eb4c9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">JavaScript</text>
+        <rect x="722" y="103" width="5" height="7" fill="#f7ae54" shape-rendering="crispEdges"/><rect x="729" y="103" width="5" height="7" fill="#f7ae54" shape-rendering="crispEdges"/><rect x="736" y="103" width="5" height="7" fill="#f7ae54" shape-rendering="crispEdges"/><rect x="743" y="103" width="5" height="7" fill="#ffe1a8" shape-rendering="crispEdges"/><rect x="750" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="757" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="764" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="771" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="778" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="785" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="792" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="799" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="806" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="813" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="820" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/><rect x="827" y="103" width="5" height="7" fill="#2e1d0a" shape-rendering="crispEdges"/>
+        <text x="864" y="110" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">11%</text>
+      
+        <text x="654" y="127" fill="#9eb4c9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">Rust</text>
+        <rect x="722" y="120" width="5" height="7" fill="#e0822d" shape-rendering="crispEdges"/><rect x="729" y="120" width="5" height="7" fill="#f7ae54" shape-rendering="crispEdges"/><rect x="736" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="743" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="750" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="757" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="764" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="771" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="778" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="785" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="792" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="799" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="806" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="813" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="820" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/><rect x="827" y="120" width="5" height="7" fill="#2c1708" shape-rendering="crispEdges"/>
+        <text x="864" y="127" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">7%</text>
+      
+        <text x="654" y="144" fill="#9eb4c9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">Verilog</text>
+        <rect x="722" y="137" width="5" height="7" fill="#2dd4bf" shape-rendering="crispEdges"/><rect x="729" y="137" width="5" height="7" fill="#99f6e4" shape-rendering="crispEdges"/><rect x="736" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="743" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="750" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="757" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="764" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="771" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="778" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="785" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="792" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="799" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="806" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="813" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="820" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/><rect x="827" y="137" width="5" height="7" fill="#0a2925" shape-rendering="crispEdges"/>
+        <text x="864" y="144" text-anchor="end" fill="#6df2c4" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">7%</text>
+      
+  </g>
+
+  <!-- Bottom Silkscreen Telemetry Footer Strip -->
+  <text x="30" y="169" fill="#52677c" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.8">CH1: 4-OP FM · CH2: TELEMETRY BUS · GITHUB ACTIONS AUTO-SYNC</text>
+  <text x="870" y="169" text-anchor="end" fill="#7d7263" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.8">SYNCED 2027-01-02</text>
+</svg>
